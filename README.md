@@ -47,7 +47,6 @@
         <ul>  
           <li><a href = https://github.com/Ryan4012/HomeLab>Home Lab</a></li>
           <li><a href = https://github.com/Ryan4012/DevOps>Self-Hosted DevOps Platform</a></li>
-          <li><a href = https://github.com/Ryan4012/Auto-Client>Automated Booking & Client Management Platform</a></li>
           <li><a href = https://github.com/Ryan4012/AzureHomeSOCLab>Azure Home SOC Lab</a></li>
           <li><a href = https://github.com/Ryan4012/454-wazuh>Wazuh SIEM with Ansible</a></li>
           <!-- <li><a href = https://github.com/Ryan4012/project-url>...</a></li> -->
@@ -91,6 +90,7 @@
       </td>  
       <td>
        <ul>
+          <li><a href = https://github.com/Ryan4012/Auto-Client>Automated Booking & Client Management Platform</a></li>
           <li><a href = https://github.com/Ryan4012/CoffeeShopGame>Coffee Shop Game in Python</a></li>
           <li><a href = https://github.com/Ryan4012/PersonalPortfolioTemp>Personal Portfolio Template in HTML/CSS</a></li>
           <li><a href = https://github.com/Ryan4012/Algorithm-Visualizer>Algorithm Visualizer</a></li>
