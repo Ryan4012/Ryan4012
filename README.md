@@ -49,6 +49,7 @@
           <li><a href = https://github.com/Ryan4012/DevOps>Self-Hosted DevOps Platform</a></li>
           <li><a href = https://github.com/Ryan4012/Auto-Client>Automated Booking & Client Management Platform</a></li>
           <li><a href = https://github.com/Ryan4012/AzureHomeSOCLab>Azure Home SOC Lab</a></li>
+          <li><a href = https://github.com/Ryan4012/454-wazuh>Wazuh SIEM with Ansible</a></li>
           <!-- <li><a href = https://github.com/Ryan4012/project-url>...</a></li> -->
         </ul>
       </td>
@@ -58,6 +59,7 @@
           <li><a href = https://github.com/Ryan4012/FIM>FIM (File Integrity Monitor) System</a></li>
           <li><a href = https://github.com/Ryan4012/OpenSSL-keypair-demo>OpenSSL Keypair Demo</a></li>
           <li><a href = https://github.com/Ryan4012/Secure-ZMQ-messaging-demo>Secure ZMQ Messaging Demo</a></li>
+          <!-- <li><a href = https://github.com/Ryan4012/project-url>...</a></li> -->
         </ul>
       </td> 
       <td>
