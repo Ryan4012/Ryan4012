@@ -64,7 +64,7 @@
       </td> 
       <td>
         <ul>
-          <li><a href = https://github.com/Ryan4012/Local-Ai>Local AI Model</a></li>
+          <li><a href = https://github.com/Ryan4012/Local-AI>Local AI Model</a></li>
           <!-- <li><a href = https://github.com/Ryan4012/project-url>...</a></li> -->
         </ul>
       </td>
