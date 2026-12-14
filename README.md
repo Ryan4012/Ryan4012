@@ -45,26 +45,26 @@
     <tr>
       <td>
         <ul>  
-          <li><a href = https://github.com/Ryan4012/HomeLab>Home Lab</a></li>
-          <li><a href = https://github.com/Ryan4012/DevOps>Self-Hosted DevOps Platform</a></li>
-          <li><a href = https://github.com/Ryan4012/AzureHomeSOCLab>Azure Home SOC Lab</a></li>
-          <li><a href = https://github.com/Ryan4012/454-wazuh>Wazuh SIEM with Ansible</a></li>
-          <!-- <li><a href = https://github.com/Ryan4012/project-url>...</a></li> -->
+            <li><a href = https://github.com/Ryan4012/HomeLab>Home Lab</a></li>
+            <li><a href = https://github.com/Ryan4012/DevOps>Self-Hosted DevOps Platform</a></li>
+            <li><a href = https://github.com/Ryan4012/AzureHomeSOCLab>Azure Home SOC Lab</a></li>
+            <li><a href = https://github.com/Ryan4012/454-wazuh>Wazuh SIEM with Ansible</a></li>
+            <!-- <li><a href = https://github.com/Ryan4012/project-url>...</a></li> -->
         </ul>
       </td>
       <td>
         <ul>
-          <li><a href = https://github.com/Ryan4012/VulnerabilityManagementLab>Vulnerability Managment Lab</a></li>
-          <li><a href = https://github.com/Ryan4012/FIM>FIM (File Integrity Monitor) System</a></li>
-          <li><a href = https://github.com/Ryan4012/OpenSSL-keypair-demo>OpenSSL Keypair Demo</a></li>
-          <li><a href = https://github.com/Ryan4012/Secure-ZMQ-messaging-demo>Secure ZMQ Messaging Demo</a></li>
-          <!-- <li><a href = https://github.com/Ryan4012/project-url>...</a></li> -->
+            <li><a href = https://github.com/Ryan4012/VulnerabilityManagementLab>Vulnerability Managment Lab</a></li>
+            <li><a href = https://github.com/Ryan4012/FIM>FIM (File Integrity Monitor) System</a></li>
+            <li><a href = https://github.com/Ryan4012/OpenSSL-keypair-demo>OpenSSL Keypair Demo</a></li>
+            <li><a href = https://github.com/Ryan4012/Secure-ZMQ-messaging-demo>Secure ZMQ Messaging Demo</a></li>
+            <!-- <li><a href = https://github.com/Ryan4012/project-url>...</a></li> -->
         </ul>
       </td> 
       <td>
         <ul>
-          <li><a href = https://github.com/Ryan4012/Local-AI>Local AI Model</a></li>
-          <!-- <li><a href = https://github.com/Ryan4012/project-url>...</a></li> -->
+            <li><a href = https://github.com/Ryan4012/Local-AI>Local AI Model</a></li>
+            <!-- <li><a href = https://github.com/Ryan4012/project-url>...</a></li> -->
         </ul>
       </td>
     </tr>
@@ -82,19 +82,20 @@
     <tr>
       <td>
         <ul>
-          <li><a href = https://github.com/Ryan4012/ActiveDirectoryLab>Active Directory Environment</a></li>
-          <li><a href = https://github.com/Ryan4012/PC-Build>PC Build</a></li>
-          <li><a href = https://github.com/Ryan4012/DNS-Pi-Hole>DNS Pi-hole</a></li>
-          <!-- <li><a href = https://github.com/Ryan4012/HomeLab>Home Lab</a></li> -->
+            <li><a href = https://github.com/Ryan4012/ID-Sec-AD-Lab>Active Directory Tiered Enterprise Identity & Security Lab (New)</a></li>
+            <li><a href = https://github.com/Ryan4012/ActiveDirectoryLab>Active Directory Environment (Old)</a></li>
+            <li><a href = https://github.com/Ryan4012/PC-Build>PC Build</a></li>
+            <li><a href = https://github.com/Ryan4012/DNS-Pi-Hole>DNS Pi-hole</a></li>
+            <!-- <li><a href = https://github.com/Ryan4012/HomeLab>Home Lab</a></li> -->
         </ul>
       </td>  
       <td>
        <ul>
-          <li><a href = https://github.com/Ryan4012/Auto-Client>Automated Booking & Client Management Platform</a></li>
-          <li><a href = https://github.com/Ryan4012/CoffeeShopGame>Coffee Shop Game in Python</a></li>
-          <li><a href = https://github.com/Ryan4012/PersonalPortfolioTemp>Personal Portfolio Template in HTML/CSS</a></li>
-          <li><a href = https://github.com/Ryan4012/Algorithm-Visualizer>Algorithm Visualizer</a></li>
-          <li><a href = https://github.com/Ryan4012/PiCamApp>Pi Camera App</a></li>
+           <li><a href = https://github.com/Ryan4012/Auto-Client>Automated Booking & Client Management Platform</a></li>
+           <li><a href = https://github.com/Ryan4012/CoffeeShopGame>Coffee Shop Game in Python</a></li>
+           <li><a href = https://github.com/Ryan4012/PersonalPortfolioTemp>Personal Portfolio Template in HTML/CSS</a></li>
+           <li><a href = https://github.com/Ryan4012/Algorithm-Visualizer>Algorithm Visualizer</a></li>
+           <li><a href = https://github.com/Ryan4012/PiCamApp>Pi Camera App</a></li>
         </ul>
       </td>
     </tr>
@@ -137,9 +138,9 @@
     <tr>
       <td>
         <ul>
-          <li><a href = https://github.com/Ryan4012/OSS-WS> Offensive Security Society (OSS) @ CSUF </a></li>
-          <li><a href = https://github.com/Ryan4012/THM> TryHackMe </a></li>
-          <li><a href = https://github.com/Ryan4012/OTW> OverTheWire (Linux Games) </a></li>
+            <li><a href = https://github.com/Ryan4012/OSS-WS> Offensive Security Society (OSS) @ CSUF </a></li>
+            <li><a href = https://github.com/Ryan4012/THM> TryHackMe </a></li>
+            <li><a href = https://github.com/Ryan4012/OTW> OverTheWire (Linux Games) </a></li>
         </ul>
       </td> 
     </tr>
@@ -159,9 +160,9 @@
     <tr>
       <td>
         <ul>
-          <li><a href = https://www.coursera.org/account/accomplishments/specialization/FZH7VG7NBDH7>Google IT Support Professional Certificate</a></li>
-          <li><a href = https://cp.certmetrics.com/comptia/en/public/verify/credential/86eb50784bdf448488a324ea7c3aaf00>CompTIA Security+</a></li>
-          <li><a href = https://github.com/Ryan4012/cert-url>...</a></li>
+            <li><a href = https://www.coursera.org/account/accomplishments/specialization/FZH7VG7NBDH7>Google IT Support Professional Certificate</a></li>
+            <li><a href = https://cp.certmetrics.com/comptia/en/public/verify/credential/86eb50784bdf448488a324ea7c3aaf00>CompTIA Security+</a></li>
+            <li><a href = https://github.com/Ryan4012/cert-url>...</a></li>
         </ul>
       </td>
     </tr>
@@ -172,6 +173,7 @@
 - Local AI Model Integration
 - Home Lab Infrastructure
 - Security Monitoring
+
 
 
 <!--
